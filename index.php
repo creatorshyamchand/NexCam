@@ -1,4 +1,4 @@
-<?php
+ <?php
 $botToken = "8084831023:AAHrNGwIHohPyylhHVS9_6N6z6Nnc1Ux_44";
 $api = "https://api.telegram.org/bot$botToken";
 
@@ -39,7 +39,7 @@ if ($message) {
     if (file_exists("step_$chatId")) {
         unlink("step_$chatId");
         $name = urlencode($text);
-        $link = "https://creatorchat.xo.je/index.php?u=$chatId&n=$name";
+        $link = "https://creatorchat.xo.je/NexCam/index.php?u=$chatId&n=$name";
         tg("sendMessage",[
             "chat_id"=>$chatId,
             "text"=>"✅ Your link is ready\n\n$link",
